@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.hero {
+  width: 100%;
+  height: 100vh;
+  background-image: url("pic/bg3.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 10px 10%;
+  overflow: hidden;
+  position: relative;
+}
+
+nav {
+  padding: 10px 0%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 150px;
+}
+
+nav ul li {
+  list-style: none;
+  display: inline-block;
+  margin: 10px 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 400;
+}
+
+.login-btn {
+  text-decoration: none;
+  color: #333;
+  margin-right: 15px;
+  front-weight: 400;
+
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 14px 40px;
+  color: #fff;
+  background-image: linear-gradient(45deg, #df9881, #c434c4);
+  font-size: 14px;
+  border-radius: 50px;
+  border-top-right-radius: 40px;
+  transition: 0.3s ease;
+}
+
+.content {
+  margin-top: 10%;
+  max-width: 600px;
+}
+
+.content h1 {
+  font-size: 100px;
+  color: #222;
+  padding: 20px 90px;
+}
+
+.content p {
+  margin: 10px 0 30px;
+  color: #df4881;
+  animation-delay: 0.5s;
+  padding: 10px 70px;
+
+}
+
+.content .btn {
+  font-size: 16px;
+  padding: 15px 80px;
+  animation-delay: 1s;
+}
+
+.btn:hover {
+  background: linear-gradient(45deg, #515, #658);
+  transform: scale(1.0s);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.Features-img{
+width: 400px;
+position: absolute;
+bottom: 0;
+right: 10%;
+transform: translate(-50%, -50%);
+background: transparent;
+}
+
+
+.Features-img.anim {
+  animation-delay: 1.5s;
+}
+
+
+.anim{
+    opacity: 0;
+    transform: translateY(30px);
+    animation: moveup 0.5s linear forwards;
+}
+
+@keyframes moveup {
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
